@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#F7FAFC"/>
+  <g transform="translate(80,80)">
+    <rect x="0" y="0" width="480" height="640" rx="20" fill="#00BFA6" opacity="0.95"/>
+    <rect x="560" y="0" width="480" height="640" rx="20" fill="#FFFFFF" />
+    <g transform="translate(88,64)">
+      <circle cx="120" cy="120" r="88" fill="#fff" opacity="0.9" />
+      <path d="M120 96c13 0 24 11 24 24s-11 24-24 24-24-11-24-24 11-24 24-24z" fill="#00BFA6"/>
+      <rect x="56" y="240" width="256" height="18" rx="9" fill="#fff"/>
+      <rect x="56" y="272" width="196" height="14" rx="7" fill="#fff" opacity="0.9"/>
+    </g>
+    <g transform="translate(620,64)">
+      <rect x="32" y="32" width="416" height="88" rx="8" fill="#F1F5F9"/>
+      <rect x="32" y="136" width="416" height="392" rx="8" fill="#EEF2F7"/>
+      <text x="64" y="200" font-family="Arial" font-size="28" fill="#2D3748">Professional care</text>
+      <text x="64" y="240" font-family="Arial" font-size="20" fill="#4A5568">Compassionate doctors and modern facilities</text>
+    </g>
+  </g>
+</svg>

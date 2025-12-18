@@ -1,0 +1,477 @@
+.reports-container {
+  padding-top: 80px;
+  background: linear-gradient(135deg, #E3F2FD 0%, #F0F9FB 100%);
+  min-height: 100vh;
+}
+
+/* Hero Section */
+.reports-hero {
+  background: linear-gradient(135deg, rgba(0, 191, 166, 0.92), rgba(0, 149, 138, 0.92)), linear-gradient(-45deg, #00BFA6, #00958a, #FF5F45, #ff7a66);
+  background-size: 100% 100%, 400% 400%;
+  animation: gradient 15s ease infinite;
+  padding: 3rem 2rem;
+  text-align: center;
+  color: white;
+  min-height: 25vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.reports-hero-content {
+  max-width: 800px;
+  animation: slideInLeft 0.8s ease-out;
+}
+
+.reports-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.reports-hero p {
+  font-size: 1.1rem;
+  opacity: 0.95;
+}
+
+/* Reports Content */
+.reports-content {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+/* Controls Section */
+.reports-controls {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  align-items: flex-end;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 250px;
+  position: relative;
+}
+
+.search-input {
+  width: 100%;
+  padding: 0.8rem 1rem 0.8rem 2.8rem;
+  border: 2px solid #E2E8F0;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #00BFA6;
+  box-shadow: 0 0 0 3px rgba(0, 191, 166, 0.1);
+}
+
+.search-icon {
+  position: absolute;
+  left: 0.8rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.1rem;
+}
+
+.filter-box {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.filter-box label {
+  font-weight: 600;
+  color: #2D3748;
+  white-space: nowrap;
+}
+
+.specialty-filter {
+  padding: 0.8rem 1rem;
+  border: 2px solid #E2E8F0;
+  border-radius: 10px;
+  background: white;
+  color: #2D3748;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.specialty-filter:hover,
+.specialty-filter:focus {
+  border-color: #00BFA6;
+  outline: none;
+}
+
+.clear-button {
+  padding: 0.8rem 1.2rem;
+  background: #FED7D7;
+  color: #C53030;
+  border: none;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.clear-button:hover {
+  background: #FC8181;
+  color: white;
+  transform: translateY(-2px);
+}
+
+/* Stats */
+.reports-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.stat-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  border-left: 5px solid #00BFA6;
+}
+
+.stat-number {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #00BFA6;
+  margin-bottom: 0.5rem;
+}
+
+.stat-label {
+  font-size: 0.95rem;
+  color: #718096;
+  font-weight: 500;
+}
+
+/* Table */
+.appointments-table-wrapper {
+  background: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.appointments-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.appointments-table thead {
+  background: linear-gradient(135deg, rgba(0, 191, 166, 0.1), rgba(0, 149, 138, 0.05));
+  border-bottom: 2px solid #E2E8F0;
+}
+
+.appointments-table th {
+  padding: 1.2rem;
+  text-align: left;
+  font-weight: 600;
+  color: #2D3748;
+  font-size: 0.95rem;
+}
+
+.appointments-table tbody tr {
+  border-bottom: 1px solid #E2E8F0;
+  transition: all 0.3s ease;
+}
+
+.appointments-table tbody tr:hover {
+  background: rgba(0, 191, 166, 0.05);
+}
+
+.appointments-table td {
+  padding: 1rem 1.2rem;
+  color: #4A5568;
+  font-size: 0.95rem;
+}
+
+.patient-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-weight: 600;
+  color: #2D3748;
+}
+
+.patient-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #00BFA6, #00958a);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: white;
+}
+
+.specialty-badge {
+  background: linear-gradient(135deg, rgba(0, 191, 166, 0.15), rgba(0, 149, 138, 0.1));
+  color: #00BFA6;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.time-badge {
+  background: #E6FFFA;
+  color: #00958a;
+  padding: 0.4rem 0.8rem;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.date-cell {
+  color: #2D3748;
+  font-weight: 500;
+}
+
+.reason-cell {
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: #718096;
+}
+
+.booked-date {
+  color: #A0AEC0;
+  font-size: 0.9rem;
+}
+
+.action-cell {
+  text-align: center;
+}
+
+.delete-button {
+  background: #FED7D7;
+  color: #C53030;
+  border: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1.2rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+  font-weight: 700;
+}
+
+.delete-button:hover {
+  background: #FC8181;
+  color: white;
+  transform: scale(1.1);
+}
+
+/* No Results */
+.no-results {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.no-results p {
+  font-size: 1.1rem;
+  color: #718096;
+  margin: 0;
+}
+
+/* Empty State */
+.empty-state {
+  background: white;
+  padding: 4rem 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.5s ease-out;
+}
+
+.empty-icon {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.empty-state h2 {
+  font-size: 1.8rem;
+  color: #2D3748;
+  margin-bottom: 0.8rem;
+  font-weight: 700;
+}
+
+.empty-state p {
+  font-size: 1rem;
+  color: #718096;
+  margin: 0;
+  max-width: 500px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+
+/* Animations */
+@keyframes gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .appointments-table {
+    font-size: 0.85rem;
+  }
+
+  .appointments-table th,
+  .appointments-table td {
+    padding: 0.8rem;
+  }
+
+  .reason-cell {
+    max-width: 120px;
+  }
+}
+
+@media (max-width: 768px) {
+  .reports-hero h1 {
+    font-size: 2rem;
+  }
+
+  .reports-controls {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .search-box,
+  .filter-box {
+    width: 100%;
+  }
+
+  .filter-box {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .clear-button {
+    width: 100%;
+  }
+
+  .reports-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .appointments-table-wrapper {
+    overflow-x: auto;
+  }
+
+  .appointments-table {
+    min-width: 800px;
+  }
+
+  .appointments-table th,
+  .appointments-table td {
+    padding: 0.6rem;
+    font-size: 0.8rem;
+  }
+
+  .patient-avatar {
+    width: 30px;
+    height: 30px;
+    font-size: 1rem;
+  }
+
+  .patient-name-cell {
+    gap: 0.5rem;
+  }
+
+  .reason-cell {
+    display: none;
+  }
+
+  .booked-date {
+    display: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .reports-hero {
+    padding: 2rem 1rem;
+    min-height: 20vh;
+  }
+
+  .reports-hero h1 {
+    font-size: 1.5rem;
+  }
+
+  .reports-hero p {
+    font-size: 0.95rem;
+  }
+
+  .reports-content {
+    padding: 1.5rem 1rem;
+  }
+
+  .search-input {
+    padding: 0.6rem 0.8rem 0.6rem 2.2rem;
+    font-size: 0.85rem;
+  }
+
+  .stat-number {
+    font-size: 2rem;
+  }
+
+  .empty-state {
+    padding: 2.5rem 1rem;
+  }
+
+  .empty-icon {
+    font-size: 3rem;
+  }
+
+  .empty-state h2 {
+    font-size: 1.3rem;
+  }
+}

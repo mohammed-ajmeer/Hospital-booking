@@ -1,0 +1,230 @@
+.signup-container {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.signup-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1100px;
+  padding: 1rem;
+}
+
+.illustration {
+  flex: 1 1 44%;
+  min-width: 300px;
+  height: 400px;
+  position: relative;
+  pointer-events: none;
+  z-index: 1;
+  background-image: url(../login_img.svg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  margin: 1rem;
+}
+
+/* .illustration svg {
+  max-width: 360px;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.12);
+} */
+
+.animated-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: linear-gradient(-45deg, #00BFA6, #00958a, #FF5F45, #ff7a66);
+  background-size: 400% 400%;
+  animation: gradient 15s ease infinite;
+  z-index: 0;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 2.5rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  animation: cardEntrance 1s ease-out;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+h1 {
+  color: #2D3748;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.form-group {
+  position: relative;
+  margin-bottom: 1.5rem;
+}
+
+input {
+  width: 100%;
+  padding: 1rem;
+  border: 2px solid #E2E8F0;
+  border-radius: 10px;
+  font-size: 1rem;
+  background: transparent;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  border-color: #00BFA6;
+  box-shadow: 0 0 0 3px rgba(0, 191, 166, 0.1);
+}
+
+input.error {
+  border-color: #FF5F45;
+}
+
+label {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #718096;
+  transition: all 0.3s ease;
+  pointer-events: none;
+  font-size: 1rem;
+}
+
+input:focus + label,
+input:not(:placeholder-shown) + label {
+  top: 0;
+  transform: translateY(-50%) scale(0.8);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 0 0.5rem;
+  color: #00BFA6;
+}
+
+input.error:focus + label,
+input.error:not(:placeholder-shown) + label {
+  color: #FF5F45;
+}
+
+.error-message {
+  color: #FF5F45;
+  font-size: 0.8rem;
+  position: absolute;
+  bottom: -1.2rem;
+  left: 0;
+}
+
+.signup-button {
+  width: 100%;
+  padding: 1rem;
+  background: #00BFA6;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  margin-top: 1rem;
+}
+
+.signup-button:hover {
+  transform: scale(1.02);
+  background: #00a58f;
+}
+
+.signup-button:active {
+  transform: scale(0.98);
+}
+
+.signup-button::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  transition: width 0.6s ease, height 0.6s ease;
+}
+
+.signup-button:active::after {
+  width: 300px;
+  height: 300px;
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1.5rem;
+  color: #718096;
+}
+
+.login-link button {
+  background: none;
+  border: none;
+  color: #00BFA6;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.login-link button:hover {
+  color: #00a58f;
+}
+
+@media (max-width: 880px) {
+  .signup-inner {
+    flex-direction: column;
+    padding: 1.25rem;
+  }
+
+  .illustration {
+    height: 300px;
+    min-width: 200px;
+    max-width: 100%;
+    margin: 0.5rem auto;
+  }
+
+  .signup-card {
+    max-width: 520px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .illustration {
+    height: 200px;
+  }
+
+  .signup-card {
+    padding: 1.5rem;
+  }
+}
